@@ -1,0 +1,691 @@
+/* ============================================
+   MODERN DESIGN SYSTEM
+   Student Management System
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #4acbad;
+    /* Light Mint/Cyan BG */
+    min-height: 100vh;
+    color: #1a1a2e;
+    text-align: center;
+    padding: 0;
+}
+
+/* ============================================
+   AUTH PAGES (Login & Register)
+   ============================================ */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #08D9D6 0%, #00A86B 100%);
+    /* Strong Cyan to Mint Leaf Gradient */
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.auth-header {
+    background: linear-gradient(135deg, #08D9D6 0%, #00A86B 100%);
+    /* Strong Cyan to Mint Leaf Gradient */
+    padding: 32px 36px 28px;
+    text-align: center;
+}
+
+.auth-header h2 {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 6px 0;
+    letter-spacing: -0.3px;
+}
+
+.auth-header p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 14px;
+    margin: 0;
+    font-weight: 400;
+}
+
+.auth-body {
+    padding: 32px 36px 36px;
+}
+
+/* ============================================
+   FORM PAGES (Add Student, etc.)
+   ============================================ */
+.form-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background: #6abaa7;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 520px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    animation: slideUp 0.4s ease-out;
+}
+
+.form-header {
+    background: linear-gradient(135deg, #08D9D6 0%, #00A86B 100%);
+    /* Strong Cyan to Mint Leaf Gradient */
+    padding: 24px 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.form-header h2 {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.form-header a {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 6px 16px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.form-header a:hover {
+    background: rgba(255, 255, 255, 0.25);
+    color: #fff;
+    text-decoration: none;
+}
+
+.form-body {
+    padding: 32px 36px 36px;
+}
+
+/* ============================================
+   FORM ELEMENTS (shared)
+   ============================================ */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 6px;
+    letter-spacing: 0.2px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 11px 14px;
+    margin: 0;
+    border: 1.5px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: inherit;
+    background: #f9fafb;
+    color: #1a1a2e;
+    transition: all 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #08D9D6;
+    /* Strong Cyan Focus */
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(8, 217, 214, 0.15);
+    /* Strong Cyan Shadow */
+}
+
+.form-group input::placeholder {
+    color: #9ca3af;
+}
+
+.btn-full {
+    width: 100%;
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #08D9D6 0%, #00A86B 100%);
+    /* Strong Cyan to Mint Leaf Gradient */
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    margin-top: 8px;
+    transition: all 0.2s ease;
+    letter-spacing: 0.2px;
+}
+
+.btn-full:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(8, 217, 214, 0.4);
+    /* Strong Cyan Shadow */
+}
+
+.form-footer {
+    text-align: center;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #f0f0f0;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.form-footer a {
+    color: #08D9D6;
+    /* Strong Cyan Link */
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}
+
+/* ============================================
+   DASHBOARD LAYOUT
+   ============================================ */
+.container-wide {
+    width: 96%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    text-align: left;
+}
+
+/* --- Top Bar --- */
+.top-bar {
+    background: #fff;
+    padding: 20px 30px;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.top-bar h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a1a2e;
+}
+
+.top-bar .role-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    background: #e0f2f1;
+    /* Light Mint Leaf BG */
+    color: #004d40;
+    /* Dark Mint Leaf Text */
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+/* --- Nav Links & Settings --- */
+.top-bar-nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-links a {
+    display: inline-block;
+    padding: 8px 20px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #004d40;
+    /* Dark Mint Leaf Text */
+    background: #e0f2f1;
+    /* Light Mint Leaf BG */
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.nav-links a:hover {
+    background: #b2dfdb;
+    /* Lighter Mint Leaf BG */
+    text-decoration: none;
+    transform: translateY(-1px);
+}
+
+.nav-links a.btn-logout {
+    color: #c5221f;
+    background: #b2dfdb;
+}
+
+.nav-links a.btn-logout:hover {
+    background: #b2dfdb;
+}
+
+/* --- Settings Menu --- */
+.settings-menu {
+    position: relative;
+    display: inline-block;
+}
+
+.settings-icon {
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 50%;
+    transition: background-color 0.2s ease;
+}
+
+.settings-dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 40px;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.settings-dropdown a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+}
+
+.settings-dropdown a:hover {
+    background-color: #f1f1f1;
+}
+
+.settings-dropdown.show {
+    display: block;
+}
+
+
+/* --- Card Panel (table, content) --- */
+.card {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    padding: 28px 30px;
+}
+
+.card h3 {
+    margin: 0 0 18px 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a2e;
+}
+
+/* --- NEW: Stats Section --- */
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.stat-box {
+    background: #fff;
+    padding: 24px;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    text-align: left;
+}
+
+.stat-box h4 {
+    margin: 0 0 8px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stat-box p {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+
+/* ============================================
+   BACKUP PAGE
+   ============================================ */
+.backup-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 40px 20px;
+    background: #6abaa7;
+}
+
+.backup-card {
+    width: 100%;
+    max-width: 720px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    animation: slideUp 0.4s ease-out;
+}
+
+.backup-header {
+    background: linear-gradient(135deg, #08D9D6 0%, #00A86B 100%);
+    /* Strong Cyan to Mint Leaf Gradient */
+    padding: 24px 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.backup-header h2 {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.backup-header a {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 6px 16px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.backup-header a:hover {
+    background: rgba(255, 255, 255, 0.25);
+    color: #fff;
+    text-decoration: none;
+}
+
+.backup-body {
+    padding: 32px 36px 36px;
+    text-align: left;
+}
+
+/* ============================================
+   TYPOGRAPHY
+   ============================================ */
+h2 {
+    margin-bottom: 15px;
+    color: #1a1a2e;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+h3 {
+    margin: 24px 0 12px;
+    color: #1a1a2e;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* ============================================
+   FORM INPUTS (global fallback)
+   ============================================ */
+input,
+select {
+    width: 100%;
+    padding: 11px 14px;
+    margin: 6px 0;
+    border: 1.5px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: inherit;
+    display: block;
+    background: #f9fafb;
+    color: #1a1a2e;
+    transition: all 0.2s ease;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #08D9D6;
+    /* Strong Cyan Focus */
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(8, 217, 214, 0.15);
+    /* Strong Cyan Shadow */
+}
+
+button {
+    padding: 10px 24px;
+    background: linear-gradient(135deg, #08D9D6 0%, #00A86B 100%);
+    /* Strong Cyan to Mint Leaf Gradient */
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    margin-top: 12px;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(8, 217, 214, 0.3);
+    /* Strong Cyan Shadow */
+}
+
+.btn-delete {
+    background: none;
+    color: #c5221f;
+    border: 1.5px solid #fca5a5;
+    padding: 6px 16px;
+    font-size: 12px;
+    font-weight: 600;
+    margin: 0;
+    border-radius: 8px;
+    transform: none;
+    box-shadow: none;
+}
+
+.btn-delete:hover {
+    background: #fef2f2;
+    border-color: #c5221f;
+    color: #991b1b;
+    transform: none;
+    box-shadow: none;
+}
+
+/* ============================================
+   ALERTS
+   ============================================ */
+.error {
+    color: #991b1b;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    text-align: left;
+    font-weight: 500;
+}
+
+.success {
+    color: #065f46;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    text-align: left;
+    font-weight: 500;
+}
+
+/* ============================================
+   TABLE
+   ============================================ */
+.table-wrapper {
+    overflow-x: auto;
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    background: #f9fafb;
+    color: #6b7280;
+    padding: 12px 14px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    border-bottom: 2px solid #e5e7eb;
+    text-align: left;
+}
+
+table td {
+    padding: 14px 14px;
+    font-size: 14px;
+    border-bottom: 1px solid #f3f4f6;
+    color: #374151;
+    text-align: left;
+}
+
+table tbody tr {
+    transition: background 0.15s ease;
+}
+
+table tbody tr:hover {
+    background: #f9fafb;
+}
+
+table tbody tr td:first-child {
+    font-weight: 600;
+    color:  #1a1a2e;
+   
+}
+
+.no-data {
+    padding: 48px 14px !important;
+    color: #000000;
+    font-style: normal;
+    text-align: center !important;
+    font-size: 15px;
+}
+
+/* ============================================
+   MISC
+   ============================================ */
+a {
+    color: #08D9D6;
+    /* Strong Cyan Link */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+code {
+    background: #f3f4f6;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    display: inline-block;
+    word-break: break-all;
+    font-family: 'Consolas', 'Fira Code', monospace;
+    color: #4b5563;
+}
+
+p {
+    margin: 5px 0;
+    line-height: 1.6;
+}
+
+ul {
+    text-align: left;
+    margin: 10px 20px;
+}
+
+ul li {
+    margin: 6px 0;
+    font-size: 14px;
+    color: #4b5563;
+}
+
+/* Legacy fallback for .container */
+.container {
+    width: 440px;
+    margin: 80px auto;
+    padding: 40px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
